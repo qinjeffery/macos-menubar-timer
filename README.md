@@ -59,4 +59,22 @@ Tests/TimelistTests/      XCTest suite
 Resources/               Packaging assets
 scripts/                 Local build and distribution scripts
 docs/                    Website and interface images
-``'
+```
+
+## Distribution
+
+Version and build numbers are defined in `VERSION`. To create a disk image, run
+
+```bash
+./scripts/package_release.sh
+```
+
+This creates `docs/Timelist.dmg` and replaces any existing image at that path. The default build uses local signing. Public distribution requires an appropriate Apple signing identity and notarization setup.
+
+### Cloudflare website
+
+The static website lives in `docs/`. Its download buttons point to `Timelist.dmg` in the same directory.
+
+For a Git-connected Cloudflare Pages deployment, publish `docs/` as the output directory. The repository ignores DMG files by default. If you intend to include the image in that deployment, add `!docs/Timelist.dmg` after the `*.dmg` rule in `.gitignore` and commit the image. Cloudflare Pages limits individual assets to 25 MiB. Larger downloads can be hosted separately and linked from the site.
+
+For a direct upload, include the DMG alongside `index.html` in the uploaded folder.
