@@ -1,0 +1,21 @@
+# macOS and Xcode local files
+.DS_Store
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Swift build output and packaged releases
+.build/
+*.app/
+*.dmg
+*.pkg
+*.xcarchive/
+dist/
+
+# Local distribution files and environment settings
+*.provisionprofile
+*.mobileprovision
+.env
+.env.*
+!.env.example
