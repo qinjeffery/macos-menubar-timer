@@ -1,5 +1,7 @@
 # Timelist
 
+[Visit Timelist](https://timelistapp.com)
+
 A native macOS menu-bar timer for focused work. Timelist keeps a countdown in the menu bar and offers a floating HUD and task-based sessions.
 
 ![Timelist timer controls](docs/images/features/single-timer-view.png)
