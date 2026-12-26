@@ -4,7 +4,7 @@
 
 A native macOS menu-bar timer for focused work. Timelist keeps a countdown in the menu bar and offers a floating HUD and task-based sessions.
 
-![Timelist timer controls](docs/images/features/single-timer-view.png)
+<img width="1711" height="833" alt="single-timer-view" src="https://github.com/user-attachments/assets/24ccc9d7-202e-4177-ad0f-10e6a3645afb" />
 
 ## Features
 
@@ -18,7 +18,7 @@ A native macOS menu-bar timer for focused work. Timelist keeps a countdown in th
 
 | Floating HUD | Task view |
 | --- | --- |
-| ![Floating timer HUD](docs/images/features/single-timer-hud.png) | ![Task view](docs/images/features/tasks-view.png) |
+| <img width="1515" height="530" alt="single-timer-hud" src="https://github.com/user-attachments/assets/37c7c68b-1d7d-461d-b7cc-0f1dce87c5a5" /> | <img width="1339" height="942" alt="tasks-view" src="https://github.com/user-attachments/assets/b02dae94-c2cf-4a9a-a96d-a0f5828d76c1" /> |
 
 ## Getting started
 
